@@ -1,0 +1,1502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#04070D">
+    <meta name="description" content="AirMesh Privacy Policy. Learn how AirMesh protects your privacy with offline mesh communication, direct file sharing, zero cloud storage, and no tracking.">
+
+    <title>Privacy Policy | AirMesh</title>
+
+    <style>
+        :root {
+            --bg: #04070D;
+            --card: #0C1324;
+            --card-inner: #080E1A;
+            --cyan: #22D3EE;
+            --emerald: #10B981;
+            --text: #E5E7EB;
+            --muted: #94A3B8;
+            --border: rgba(148, 163, 184, 0.13);
+            --glow: rgba(34, 211, 238, 0.12);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 25px;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+                Roboto, Helvetica, Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.75;
+            min-height: 100vh;
+            padding: 35px 18px;
+        }
+
+        a {
+            color: var(--cyan);
+            text-decoration: none;
+            overflow-wrap: anywhere;
+            transition: color 0.2s ease;
+        }
+
+        a:hover {
+            color: #67E8F9;
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 880px;
+            margin: 0 auto;
+        }
+
+        /* HEADER */
+
+        .header {
+            text-align: center;
+            padding: 40px 20px 35px;
+            margin-bottom: 22px;
+        }
+
+        .logo {
+            width: 82px;
+            height: 82px;
+            margin: 0 auto 20px;
+            border-radius: 24px;
+            background: linear-gradient(145deg, #0C2532, #0C1324);
+            border: 1px solid rgba(34, 211, 238, 0.25);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 0 35px var(--glow);
+        }
+
+        .logo svg {
+            width: 53px;
+            height: 53px;
+        }
+
+        .header h1 {
+            color: #F8FAFC;
+            font-size: clamp(2.2rem, 7vw, 3rem);
+            font-weight: 800;
+            letter-spacing: -1.8px;
+            line-height: 1.2;
+            margin-bottom: 8px;
+        }
+
+        .header h1 span {
+            background: linear-gradient(90deg, var(--cyan), var(--emerald));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .header .subtitle {
+            color: var(--muted);
+            font-size: 1rem;
+        }
+
+        .effective-date {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            margin-top: 19px;
+            padding: 8px 16px;
+            border-radius: 30px;
+            background: rgba(34, 211, 238, 0.07);
+            border: 1px solid rgba(34, 211, 238, 0.18);
+            color: var(--cyan);
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        .status-dot {
+            width: 7px;
+            height: 7px;
+            background: var(--emerald);
+            border-radius: 50%;
+            box-shadow: 0 0 10px var(--emerald);
+        }
+
+        /* PRIVACY SUMMARY */
+
+        .summary-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 13px;
+            margin-bottom: 20px;
+        }
+
+        .summary-item {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 19px 12px;
+            text-align: center;
+        }
+
+        .summary-icon {
+            font-size: 1.55rem;
+            margin-bottom: 7px;
+        }
+
+        .summary-item h3 {
+            color: var(--cyan);
+            font-size: 0.9rem;
+            margin-bottom: 4px;
+        }
+
+        .summary-item p {
+            color: var(--muted);
+            font-size: 0.77rem;
+            line-height: 1.5;
+        }
+
+        /* CONTENT CARDS */
+
+        .card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 27px 30px;
+            margin-bottom: 17px;
+            transition: border-color 0.25s ease;
+        }
+
+        .card:hover {
+            border-color: rgba(34, 211, 238, 0.25);
+        }
+
+        .card h2 {
+            display: flex;
+            align-items: center;
+            gap: 11px;
+            color: #F8FAFC;
+            font-size: 1.19rem;
+            font-weight: 700;
+            letter-spacing: -0.3px;
+            margin-bottom: 16px;
+        }
+
+        .heading-icon {
+            width: 34px;
+            height: 34px;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+            background: rgba(34, 211, 238, 0.09);
+            font-size: 16px;
+        }
+
+        .card p {
+            color: var(--muted);
+            font-size: 0.95rem;
+            margin-bottom: 12px;
+        }
+
+        .card p:last-child {
+            margin-bottom: 0;
+        }
+
+        strong {
+            color: #DCEAF5;
+            font-weight: 650;
+        }
+
+        /* FEATURE ITEMS */
+
+        .feature-list {
+            display: flex;
+            flex-direction: column;
+            gap: 11px;
+            margin-top: 17px;
+        }
+
+        .feature {
+            display: flex;
+            align-items: flex-start;
+            gap: 13px;
+            padding: 15px 17px;
+            background: var(--card-inner);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+        }
+
+        .feature-icon {
+            font-size: 1.35rem;
+            flex-shrink: 0;
+            padding-top: 2px;
+        }
+
+        .feature h3 {
+            color: #E2E8F0;
+            font-size: 0.96rem;
+            margin-bottom: 4px;
+        }
+
+        .feature p {
+            font-size: 0.88rem;
+            margin: 0;
+        }
+
+        /* PERMISSION ITEMS */
+
+        .permission-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-top: 18px;
+        }
+
+        .permission {
+            padding: 18px 19px;
+            background: var(--card-inner);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+        }
+
+        .permission h3 {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #E2E8F0;
+            font-size: 0.99rem;
+            margin-bottom: 8px;
+        }
+
+        .permission-icon {
+            color: var(--cyan);
+            font-size: 1.1rem;
+        }
+
+        .permission-code {
+            display: inline-block;
+            padding: 5px 9px;
+            margin-bottom: 9px;
+            border-radius: 6px;
+            background: rgba(34, 211, 238, 0.07);
+            color: var(--cyan);
+            font-size: 0.78rem;
+            overflow-wrap: anywhere;
+        }
+
+        .permission p {
+            font-size: 0.89rem;
+            margin-bottom: 8px;
+        }
+
+        .permission p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* NOTICE BOX */
+
+        .notice {
+            background: linear-gradient(
+                120deg,
+                rgba(34, 211, 238, 0.08),
+                rgba(16, 185, 129, 0.06)
+            );
+            border: 1px solid rgba(34, 211, 238, 0.22);
+            border-radius: 12px;
+            padding: 17px 19px;
+            margin-top: 16px;
+        }
+
+        .notice p {
+            color: #CBD5E1;
+            font-size: 0.89rem;
+            margin: 0;
+        }
+
+        .notice strong {
+            color: var(--cyan);
+        }
+
+        /* CONTACT EMAIL */
+
+        .contact-email {
+            display: inline-block;
+            color: var(--cyan);
+            font-weight: 650;
+            font-size: 1rem;
+            padding: 10px 15px;
+            margin-top: 5px;
+            background: rgba(34, 211, 238, 0.07);
+            border: 1px solid rgba(34, 211, 238, 0.18);
+            border-radius: 9px;
+        }
+
+        .contact-email:hover {
+            background: rgba(34, 211, 238, 0.13);
+        }
+
+        /* FOOTER */
+
+        .footer {
+            text-align: center;
+            padding: 34px 15px 16px;
+            margin-top: 22px;
+            border-top: 1px solid var(--border);
+        }
+
+        .footer-brand {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: #F8FAFC;
+            letter-spacing: 0.4px;
+            margin-bottom: 7px;
+        }
+
+        .footer-brand span {
+            color: var(--cyan);
+        }
+
+        .footer p {
+            color: var(--muted);
+            font-size: 0.85rem;
+            margin-bottom: 15px;
+        }
+
+        .copyright {
+            display: block;
+            margin-top: 24px;
+            color: #64748B;
+            font-size: 0.77rem;
+            line-height: 1.7;
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 600px) {
+            body {
+                padding: 18px 12px;
+            }
+
+            .header {
+                padding: 30px 10px 27px;
+            }
+
+            .logo {
+                width: 72px;
+                height: 72px;
+                border-radius: 21px;
+            }
+
+            .card {
+                padding: 21px 18px;
+                border-radius: 13px;
+            }
+
+            .card h2 {
+                font-size: 1.06rem;
+            }
+
+            .card p {
+                font-size: 0.9rem;
+            }
+
+            .summary-grid {
+                gap: 8px;
+            }
+
+            .summary-item {
+                padding: 15px 7px;
+            }
+
+            .summary-item h3 {
+                font-size: 0.76rem;
+            }
+
+            .summary-item p {
+                font-size: 0.68rem;
+            }
+
+            .permission {
+                padding: 15px;
+            }
+
+            .permission p {
+                font-size: 0.86rem;
+            }
+
+            .feature {
+                padding: 13px;
+            }
+        }
+
+        @media (max-width: 350px) {
+            .summary-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            * {
+                transition: none !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<main class="container">
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <div class="logo" aria-label="AirMesh network emblem">
+
+            <svg viewBox="0 0 64 64" fill="none"
+                 xmlns="http://www.w3.org/2000/svg">
+
+                <circle cx="32" cy="32" r="27"
+                        stroke="#22D3EE"
+                        stroke-width="2.5"
+                        stroke-dasharray="50 8 25 8"/>
+
+                <circle cx="32" cy="32" r="19"
+                        stroke="#10B981"
+                        stroke-width="1.5"
+                        opacity="0.65"/>
+
+                <path d="M32 13L48 23V41L32 51L16 41V23L32 13Z"
+                      stroke="#22D3EE"
+                      stroke-width="2"
+                      stroke-linejoin="round"/>
+
+                <path d="M32 32L32 13M32 32L48 23M32 32L48 41M32 32L32 51M32 32L16 41M32 32L16 23"
+                      stroke="#22D3EE"
+                      stroke-width="1.8"/>
+
+                <circle cx="32" cy="32" r="5" fill="#22D3EE"/>
+
+                <circle cx="32" cy="13" r="3" fill="#10B981"/>
+                <circle cx="48" cy="23" r="3" fill="#10B981"/>
+                <circle cx="48" cy="41" r="3" fill="#10B981"/>
+                <circle cx="32" cy="51" r="3" fill="#10B981"/>
+                <circle cx="16" cy="41" r="3" fill="#10B981"/>
+                <circle cx="16" cy="23" r="3" fill="#10B981"/>
+
+            </svg>
+
+        </div>
+
+        <h1>Air<span>Mesh</span></h1>
+
+        <p class="subtitle">Privacy Policy</p>
+
+        <div class="effective-date">
+            <span class="status-dot"></span>
+            Effective Date: December 8, 2026
+        </div>
+
+    </header>
+
+
+    <!-- PRIVACY SUMMARY -->
+
+    <section class="summary-grid" aria-label="Privacy highlights">
+
+        <div class="summary-item">
+            <div class="summary-icon">📡</div>
+            <h3>100% Offline</h3>
+            <p>Direct peer-to-peer communication</p>
+        </div>
+
+        <div class="summary-item">
+            <div class="summary-icon">🔒</div>
+            <h3>Zero Cloud Storage</h3>
+            <p>No AirMesh content servers</p>
+        </div>
+
+        <div class="summary-item">
+            <div class="summary-icon">🛡️</div>
+            <h3>No Tracking</h3>
+            <p>No ads or analytics trackers</p>
+        </div>
+
+    </section>
+
+
+    <!-- 1. INTRODUCTION -->
+
+    <section class="card">
+
+        <h2>
+            <span class="heading-icon">🛡️</span>
+            1. Introduction
+        </h2>
+
+        <p>
+            Welcome to <strong>AirMesh</strong>, an offline peer-to-peer
+            communication application designed to help people communicate,
+            share files, and send emergency alerts without depending on
+            traditional internet or cellular connectivity.
+        </p>
+
+        <p>
+            AirMesh is powered by Google's
+            <strong>Nearby Connections API</strong> and uses supported
+            local wireless technologies, including Bluetooth Low Energy
+            (BLE) and Wi-Fi Direct.
+        </p>
+
+        <p>
+            Our application is designed around privacy and local-first
+            communication. Your conversations and shared content are
+            exchanged directly with nearby participating devices rather
+            than being uploaded to AirMesh cloud servers.
+        </p>
+
+        <p>
+            This Privacy Policy explains what information AirMesh handles,
+            how local device storage works, and why certain Android
+            permissions and hardware sensors are needed.
+        </p>
+
+    </section>
+
+
+    <!-- 2. CORE FEATURES -->
+
+    <section class="card">
+
+        <h2>
+            <span class="heading-icon">📡</span>
+            2. Offline Architecture and Core Features
+        </h2>
+
+        <p>
+            AirMesh is designed as a local peer-to-peer communication
+            platform. Its core communication features do not require
+            an internet connection, mobile data, or centralized
+            communication servers.
+        </p>
+
+        <div class="feature-list">
+
+            <div class="feature">
+                <div class="feature-icon">💬</div>
+                <div>
+                    <h3>Offline Mesh Chat</h3>
+                    <p>
+                        Exchange text messages and communicate with
+                        nearby AirMesh users through direct wireless
+                        peer-to-peer connections.
+                    </p>
+                </div>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon">📁</div>
+                <div>
+                    <h3>Air-Drop File Sharing</h3>
+                    <p>
+                        Send and receive files directly between compatible
+                        nearby devices using high-speed Wi-Fi Direct,
+                        including 5 GHz connections where supported by
+                        the device hardware and operating system.
+                    </p>
+                </div>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon">🎙️</div>
+                <div>
+                    <h3>Push-to-Talk Walkie-Talkie</h3>
+                    <p>
+                        Communicate with nearby peers through real-time
+                        voice bursts while holding the Push-to-Talk
+                        button.
+                    </p>
+                </div>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon">🚨</div>
+                <div>
+                    <h3>Emergency SOS Beacon</h3>
+                    <p>
+                        Send emergency alerts to nearby participating
+                        AirMesh devices through available local
+                        wireless connections.
+                    </p>
+                </div>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon">📳</div>
+                <div>
+                    <h3>Motion-Based Air-Drop</h3>
+                    <p>
+                        Optionally use phone-flick gestures detected
+                        by the accelerometer to initiate nearby
+                        file-sharing actions.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="notice">
+            <p>
+                <strong>Offline Operation:</strong>
+                AirMesh's peer-to-peer communication features are
+                designed to operate without internet or cloud servers.
+                Actual connection availability and transfer speeds
+                depend on device compatibility, wireless hardware,
+                operating-system restrictions, and nearby device
+                availability.
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- 3. ZERO CLOUD DATA COLLECTION -->
+
+    <section class="card">
+
+        <h2>
+            <span class="heading-icon">🔐</span>
+            3. Information Collection and Zero Cloud Storage
+        </h2>
+
+        <p>
+            <strong>
+                AirMesh does not collect, upload, store, sell, or share
+                your personal information or communication content
+                through AirMesh-operated external servers.
+            </strong>
+        </p>
+
+        <p>
+            We do not operate centralized cloud databases or application
+            servers for storing users' personal information or
+            communication content.
+        </p>
+
+        <p>
+            Specifically, AirMesh does not send the following information
+            to AirMesh external servers:
+        </p>
+
+        <p>
+            <strong>Personal information:</strong>
+            Personal identifiers or user account information collected
+            through an AirMesh registration system.
+        </p>
+
+        <p>
+            <strong>Messages:</strong>
+            Chat messages, private messages, or communication history.
+        </p>
+
+        <p>
+            <strong>Shared files:</strong>
+            Files transferred between nearby participating devices.
+        </p>
+
+        <p>
+            <strong>Voice data:</strong>
+            Microphone audio and Push-to-Talk voice bursts.
+        </p>
+
+        <p>
+            <strong>Location information:</strong>
+            GPS coordinates, physical location history, or location
+            tracking records.
+        </p>
+
+        <p>
+            AirMesh does not sell personal information or communication
+            content to advertisers, data brokers, or other organizations.
+        </p>
+
+        <div class="notice">
+            <p>
+                <strong>Privacy Commitment:</strong>
+                AirMesh is designed to keep your communication local
+                and exchange information directly between nearby
+                devices instead of storing it in an AirMesh cloud.
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- 4. LOCAL DEVICE STORAGE -->
+
+    <section class="card">
+
+        <h2>
+            <span class="heading-icon">📱</span>
+            4. Local Device Storage
+        </h2>
+
+        <p>
+            AirMesh stores certain information locally on your Android
+            device to remember preferences and support application
+            functionality.
+        </p>
+
+        <p>
+            The following information may be maintained in Android
+            SharedPreferences:
+        </p>
+
+        <div class="feature-list">
+
+            <div class="feature">
+                <div class="feature-icon">👤</div>
+                <div>
+                    <h3>Callsigns</h3>
+                    <p>
+                        Your selected display name or callsign used
+                        to identify your AirMesh device to nearby peers.
+                    </p>
+                </div>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon">🔗</div>
+                <div>
+                    <h3>Node IDs</h3>
+                    <p>
+                        Local device or node identifiers used to
+                        support peer identification and communication.
+                    </p>
+                </div>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon">🎨</div>
+                <div>
+                    <h3>Theme Settings</h3>
+                    <p>
+                        Your selected appearance, theme, and
+                        interface preferences.
+                    </p>
+                </div>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon">✅</div>
+                <div>
+                    <h3>Onboarding Status</h3>
+                    <p>
+                        Information indicating whether you have
+                        completed the application's initial setup.
+                    </p>
+                </div>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon">📂</div>
+                <div>
+                    <h3>Received Files</h3>
+                    <p>
+                        Files received through Air-Drop are saved
+                        locally in the designated storage location
+                        on your Android device.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <p style="margin-top: 15px;">
+            These items are stored locally to support the application.
+            They are not uploaded to an AirMesh cloud storage service.
+        </p>
+
+        <div class="notice">
+            <p>
+                <strong>Important:</strong>
+                Files saved in shared or user-selected device storage
+                may remain on your device after uninstalling AirMesh.
+                You may need to delete those files manually.
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- 5. BURN AFTER READ -->
+
+    <section class="card">
+
+        <h2>
+            <span class="heading-icon">🔥</span>
+            5. Burn-After-Read Private Messages
+        </h2>
+
+        <p>
+            AirMesh provides a privacy-focused
+            <strong>Burn-After-Read</strong> feature for supported
+            private messages.
+        </p>
+
+        <p>
+            When a Burn-After-Read message is opened, it is designed
+            to automatically expire and be deleted from the applicable
+            local application storage after <strong>10 seconds</strong>.
+        </p>
+
+        <p>
+            This feature helps minimize how long temporary private
+            messages remain stored within the application.
+        </p>
+
+        <p>
+            Automatic deletion does not guarantee that another
+            participant cannot take screenshots, photograph the
+            screen, copy message contents, or otherwise record
+            information before it expires.
+        </p>
+
+    </section>
+
+
+    <!-- 6. DATA DELETION -->
+
+    <section class="card">
+
+        <h2>
+            <span class="heading-icon">🗑️</span>
+            6. Data Deletion and Retention
+        </h2>
+
+        <p>
+            AirMesh does not maintain an external cloud database
+            containing your application data or communication history.
+        </p>
+
+        <p>
+            Locally stored application information remains on your
+            device according to the application's storage and
+            deletion behavior.
+        </p>
+
+        <p>
+            You can remove locally stored application data at any
+            time through Android's application settings.
+        </p>
+
+        <p>
+            <strong>Clear App Storage:</strong>
+            Using Android Settings to clear AirMesh's application
+            storage removes its associated local application data,
+            including stored preferences and app-private data.
+        </p>
+
+        <p>
+            <strong>Uninstall the Application:</strong>
+            Uninstalling AirMesh removes its associated app-private
+            data, subject to normal Android storage and backup
+            behavior.
+        </p>
+
+        <p>
+            Files saved in shared storage or locations outside the
+            application's private directory may require separate
+            manual deletion.
+        </p>
+
+    </section>
+
+
+    <!-- 7. ANDROID PERMISSIONS -->
+
+    <section class="card">
+
+        <h2>
+            <span class="heading-icon">⚙️</span>
+            7. Android Permissions and Hardware Access
+        </h2>
+
+        <p>
+            AirMesh uses certain Android permissions and hardware
+            capabilities to provide offline discovery, device
+            connectivity, voice communication, and optional gestures.
+        </p>
+
+        <p>
+            Each permission or sensor is used for the specific
+            functionality described below.
+        </p>
+
+        <div class="permission-list">
+
+            <!-- BLUETOOTH -->
+
+            <div class="permission">
+
+                <h3>
+                    <span class="permission-icon">📶</span>
+                    Bluetooth Permissions
+                </h3>
+
+                <div class="permission-code">
+                    BLUETOOTH_SCAN · BLUETOOTH_ADVERTISE · BLUETOOTH_CONNECT
+                </div>
+
+                <p>
+                    These permissions allow AirMesh to discover
+                    nearby Bluetooth devices, advertise its
+                    availability, and establish direct connections
+                    with other AirMesh nodes.
+                </p>
+
+                <p>
+                    Bluetooth Low Energy helps devices discover
+                    nearby peers and initiate offline communication.
+                </p>
+
+                <p>
+                    These capabilities are used for supported
+                    peer discovery and connection functionality,
+                    not for collecting personal information.
+                </p>
+
+            </div>
+
+
+            <!-- NEARBY WIFI -->
+
+            <div class="permission">
+
+                <h3>
+                    <span class="permission-icon">📡</span>
+                    Nearby Wi-Fi Devices Permission
+                </h3>
+
+                <div class="permission-code">
+                    NEARBY_WIFI_DEVICES
+                </div>
+
+                <p>
+                    This permission allows AirMesh to use supported
+                    nearby Wi-Fi discovery and connection capabilities,
+                    including Wi-Fi Direct.
+                </p>
+
+                <p>
+                    It supports direct, high-speed peer-to-peer
+                    connections for Air-Drop file sharing and
+                    supported communication features.
+                </p>
+
+                <p>
+                    5 GHz Wi-Fi Direct connectivity is available
+                    only on compatible devices and where supported
+                    by the Android operating system.
+                </p>
+
+            </div>
+
+
+            <!-- LOCATION -->
+
+            <div class="permission">
+
+                <h3>
+                    <span class="permission-icon">📍</span>
+                    Location Permissions
+                </h3>
+
+                <div class="permission-code">
+                    ACCESS_FINE_LOCATION · ACCESS_COARSE_LOCATION
+                </div>
+
+                <p>
+                    Certain Android versions and device configurations
+                    require location permissions for Bluetooth scanning
+                    and Wi-Fi Direct nearby-device discovery.
+                </p>
+
+                <p>
+                    AirMesh may request fine or coarse location
+                    permissions to satisfy these Android operating
+                    system requirements.
+                </p>
+
+                <p>
+                    <strong>
+                        AirMesh does not use these permissions to
+                        track your physical location.
+                    </strong>
+                </p>
+
+                <p>
+                    Location coordinates and location history are
+                    not intentionally collected, recorded, stored,
+                    or shared by AirMesh.
+                </p>
+
+            </div>
+
+
+            <!-- MICROPHONE -->
+
+            <div class="permission">
+
+                <h3>
+                    <span class="permission-icon">🎙️</span>
+                    Microphone Permission
+                </h3>
+
+                <div class="permission-code">
+                    RECORD_AUDIO
+                </div>
+
+                <p>
+                    AirMesh accesses the microphone strictly for
+                    its Push-to-Talk (PTT) Walkie-Talkie feature.
+                </p>
+
+                <p>
+                    When you press and hold the PTT button,
+                    the application captures your voice and
+                    transmits real-time audio bursts directly
+                    to nearby connected AirMesh peers.
+                </p>
+
+                <p>
+                    Microphone access is associated with active
+                    Push-to-Talk functionality. AirMesh does
+                    not intentionally record conversations
+                    for background storage.
+                </p>
+
+                <p>
+                    Voice bursts are not uploaded to AirMesh
+                    cloud servers or stored in external
+                    AirMesh audio databases.
+                </p>
+
+            </div>
+
+
+            <!-- ACCELEROMETER -->
+
+            <div class="permission">
+
+                <h3>
+                    <span class="permission-icon">📳</span>
+                    Motion Sensor - Accelerometer
+                </h3>
+
+                <div class="permission-code">
+                    Android Accelerometer Sensor
+                </div>
+
+                <p>
+                    AirMesh may access the device's built-in
+                    accelerometer for its optional phone-flick
+                    gesture functionality.
+                </p>
+
+                <p>
+                    When the feature is available and enabled,
+                    accelerometer readings are processed locally
+                    in real time to detect the supported gesture
+                    for initiating Air-Drop file transfers.
+                </p>
+
+                <p>
+                    The accelerometer does not need a separate
+                    dangerous runtime permission under normal
+                    Android sensor access.
+                </p>
+
+                <p>
+                    <strong>
+                        Motion sensor readings are not stored
+                        as activity history or transmitted to
+                        external servers.
+                    </strong>
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="notice">
+            <p>
+                <strong>Your Control:</strong>
+                You can manage or revoke applicable permissions
+                through Android Settings. Revoking a permission
+                may prevent the AirMesh feature that depends
+                on it from functioning correctly.
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- 8. FILE SHARING -->
+
+    <section class="card">
+
+        <h2>
+            <span class="heading-icon">📁</span>
+            8. Air-Drop File Sharing
+        </h2>
+
+        <p>
+            Air-Drop allows users to transfer files directly
+            between nearby compatible AirMesh devices.
+        </p>
+
+        <p>
+            File transfers use supported local wireless
+            connections, including high-speed Wi-Fi Direct
+            connections where available.
+        </p>
+
+        <p>
+            Files are transmitted directly between the
+            participating devices rather than being uploaded
+            to an AirMesh cloud storage server.
+        </p>
+
+        <p>
+            Received files are saved locally in the designated
+            storage location on the recipient's device.
+        </p>
+
+        <p>
+            Users are responsible for checking received files
+            and deciding whether to keep or delete them.
+            AirMesh cannot control how another participant
+            handles files after receiving them.
+        </p>
+
+    </section>
+
+
+    <!-- 9. EMERGENCY SOS -->
+
+    <section class="card">
+
+        <h2>
+            <span class="heading-icon">🚨</span>
+            9. Emergency SOS Beacon
+        </h2>
+
+        <p>
+            AirMesh includes an emergency SOS beacon intended
+            to help users notify nearby participating AirMesh
+            devices when assistance is needed.
+        </p>
+
+        <p>
+            SOS alerts are communicated using available
+            local peer-to-peer connections.
+        </p>
+
+        <p>
+            AirMesh does not operate a centralized emergency
+            dispatch center and does not automatically contact
+            official emergency services through a cloud server.
+        </p>
+
+        <p>
+            SOS availability depends on nearby compatible
+            devices, active wireless connections, permissions,
+            and device conditions.
+        </p>
+
+        <div class="notice">
+            <p>
+                <strong>Emergency Disclaimer:</strong>
+                AirMesh is a supplementary communication tool,
+                not a replacement for official emergency services.
+                Do not rely exclusively on AirMesh when immediate
+                professional emergency assistance is required.
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- 10. THIRD PARTY SERVICES -->
+
+    <section class="card">
+
+        <h2>
+            <span class="heading-icon">🔗</span>
+            10. Third-Party Services and Google Nearby Connections
+        </h2>
+
+        <p>
+            AirMesh uses Google's
+            <strong>Nearby Connections API</strong> to discover
+            nearby devices and establish peer-to-peer
+            communication connections.
+        </p>
+
+        <p>
+            Nearby Connections uses available local wireless
+            technologies to support device discovery and
+            communication without requiring AirMesh to operate
+            its own cloud messaging or file storage servers.
+        </p>
+
+        <p>
+            The Nearby Connections API is provided through
+            Google Play services. Android operating system
+            components and Google Play services may independently
+            process certain technical, operational, or diagnostic
+            information according to their own privacy policies.
+        </p>
+
+        <p>
+            Such platform-level processing is separate from
+            AirMesh's handling of messages, files, voice bursts,
+            and locally stored application information.
+        </p>
+
+        <p>
+            For more information about Google's privacy practices,
+            please visit:
+            <a href="https://policies.google.com/privacy"
+               target="_blank"
+               rel="noopener noreferrer">
+                Google Privacy Policy
+            </a>.
+        </p>
+
+    </section>
+
+
+    <!-- 11. ADVERTISING AND ANALYTICS -->
+
+    <section class="card">
+
+        <h2>
+            <span class="heading-icon">🚫</span>
+            11. Advertising, Analytics, and Tracking
+        </h2>
+
+        <p>
+            <strong>
+                AirMesh does not include third-party advertising
+                networks, advertising SDKs, or behavioral
+                advertising systems.
+            </strong>
+        </p>
+
+        <p>
+            The application does not intentionally integrate
+            third-party analytics SDKs, tracking libraries,
+            tracking pixels, or behavioral profiling tools.
+        </p>
+
+        <p>
+            AirMesh does not use advertising identifiers
+            to build advertising profiles or track users
+            across other applications.
+        </p>
+
+        <p>
+            We do not sell, rent, or share users' personal
+            information with advertisers or data brokers.
+        </p>
+
+    </section>
+
+
+    <!-- 12. CHILDREN'S PRIVACY -->
+
+    <section class="card">
+
+        <h2>
+            <span class="heading-icon">👨‍👩‍👧‍👦</span>
+            12. Children's Privacy and Users of All Ages
+        </h2>
+
+        <p>
+            AirMesh does not require account registration
+            or ask users to provide an email address,
+            phone number, or personal profile to use
+            its core communication features.
+        </p>
+
+        <p>
+            AirMesh does not knowingly collect personal
+            information from children.
+        </p>
+
+        <p>
+            The application does not include third-party
+            advertisements, behavioral analytics SDKs,
+            or tracking libraries as described in this policy.
+        </p>
+
+        <p>
+            These privacy practices apply to all users.
+            However, AirMesh includes peer-to-peer messaging
+            and file-sharing features that allow users to
+            communicate with nearby participants.
+        </p>
+
+        <p>
+            Parents and guardians should guide younger users
+            in using communication and file-sharing features
+            responsibly.
+        </p>
+
+        <p>
+            This Privacy Policy does not by itself represent
+            Google Play Families Policy approval or certification.
+        </p>
+
+    </section>
+
+
+    <!-- 13. SECURITY -->
+
+    <section class="card">
+
+        <h2>
+            <span class="heading-icon">🔒</span>
+            13. Data Security and Communication Privacy
+        </h2>
+
+        <p>
+            AirMesh is designed to reduce unnecessary data
+            exposure by keeping application information
+            locally and exchanging content directly between
+            nearby participating devices.
+        </p>
+
+        <p>
+            Wireless communications may still be affected
+            by device compatibility, operating system
+            behavior, wireless interference, and the
+            security of participating devices.
+        </p>
+
+        <p>
+            Information delivered to another participant
+            may be copied, photographed, recorded, or
+            otherwise retained by that participant.
+        </p>
+
+        <p>
+            AirMesh cannot control the actions of other
+            users or guarantee that recipients will delete
+            content received through the application.
+        </p>
+
+        <p>
+            Users should avoid sharing highly sensitive
+            information with unknown or untrusted devices.
+        </p>
+
+    </section>
+
+
+    <!-- 14. POLICY CHANGES -->
+
+    <section class="card">
+
+        <h2>
+            <span class="heading-icon">📄</span>
+            14. Changes to This Privacy Policy
+        </h2>
+
+        <p>
+            We may update this Privacy Policy from time
+            to time to reflect changes in AirMesh features,
+            Android platform requirements, or applicable
+            privacy practices.
+        </p>
+
+        <p>
+            Updated versions will be published at the
+            official AirMesh Privacy Policy webpage.
+        </p>
+
+        <p>
+            The Effective Date displayed at the beginning
+            of this document indicates when the current
+            version takes effect.
+        </p>
+
+        <p>
+            We encourage users to review this page
+            periodically.
+        </p>
+
+    </section>
+
+
+    <!-- 15. CONTACT -->
+
+    <section class="card">
+
+        <h2>
+            <span class="heading-icon">✉️</span>
+            15. Contact the Developer
+        </h2>
+
+        <p>
+            For questions, concerns, or requests regarding
+            this Privacy Policy or AirMesh's privacy practices,
+            please contact us using the email address below.
+        </p>
+
+        <a class="contact-email"
+           href="theunknownsquad999@gmail.com">
+            support@airmesh.app
+        </a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-brand">
+            Air<span>Mesh</span>
+        </div>
+
+        <p>
+            Your communication. Your privacy. No internet required.
+        </p>
+
+        <span class="copyright">
+            © 2026 AirMesh. All rights reserved.
+            <br>
+            Privacy Policy · Effective December 8, 2026
+        </span>
+
+    </footer>
+
+</main>
+
+</body>
+</html>
